@@ -205,4 +205,4 @@ repositories for their license texts and copyright holders.
 
 ---
 
-Built by [Bhaskar Pandey](https://www.bhaskarpandey.com).
+Case study: [Write Like a Human on bhaskarpandey.com](https://www.bhaskarpandey.com/work/write-like-a-human). Built by [Bhaskar Pandey](https://www.bhaskarpandey.com), AI & Automation Solutions Engineer.
